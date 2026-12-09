@@ -5,11 +5,11 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2604
 
     steps:
       - name: Checkout ejs-proto
-        uses: actions/checkout@v4
+        uses: useblacksmith/checkout@v1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
